@@ -26,14 +26,7 @@ QuickTable está pensado para restaurantes PYME donde el "servidor" es un PC nor
 - Crea accesos directos en el menú Inicio y, si se elige, en el escritorio y en el inicio automático con Windows.
 - Al abrirlo, el servidor arranca en segundo plano con un **ícono en la bandeja del sistema** que muestra la IP del servidor y permite abrir el navegador o detener QuickTable.
 
-**Descarga:** el instalador (`QuickTable_Installer_v1.8.exe`) y los manuales están en la sección [**Releases**](../../releases/latest).
-
-| Manual | Para quién |
-|---|---|
-| `Manual_Soporte_e_Instalacion.pdf` | Instalación, configuración del equipo servidor y solución de problemas |
-| `Manual_Usuario_TI.pdf` | Rol TI: configuración inicial y cuenta del administrador |
-| `Manual_Usuario_Admin.pdf` | Administrador: menú, empleados, carnets NFC, sesiones e historial |
-| `Manual_Usuario_Mesero.pdf` · `Manual_Usuario_Cocina.pdf` · `Manual_Usuario_Caja.pdf` | Uso diario de cada rol |
+**Descarga:** el instalador (`QuickTable_Installer_v1.8.exe`) está en la sección [**Releases**](../../releases/latest). Hay que ejecutarlo como administrador; después basta con asignar una IP fija al servidor y permitir QuickTable en el Firewall de Windows para redes privadas.
 
 **Requisitos del servidor:** Windows 10/11 de 64 bits, 8 GB de RAM, permisos de administrador e internet solo durante la instalación.
 
