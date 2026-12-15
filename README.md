@@ -17,6 +17,30 @@
 ---
 
 
+## 💾 Instalación en el servidor (Windows)
+
+QuickTable está pensado para restaurantes PYME donde el "servidor" es un PC normal del local y quien lo administra no necesariamente sabe de TI. Por eso se distribuye con un **instalador para Windows** que deja todo listo como una aplicación de escritorio más:
+
+- Incluye la aplicación y el entorno de **.NET 8** (autocontenido), así que no hay que instalar nada antes.
+- Si el equipo no tiene **SQL Server**, descarga e instala SQL Server 2022 Express de forma desatendida.
+- Crea accesos directos en el menú Inicio y, si se elige, en el escritorio y en el inicio automático con Windows.
+- Al abrirlo, el servidor arranca en segundo plano con un **ícono en la bandeja del sistema** que muestra la IP del servidor y permite abrir el navegador o detener QuickTable.
+
+**Descarga:** el instalador (`QuickTable_Installer_v1.8.exe`) y los manuales están en la sección [**Releases**](../../releases/latest).
+
+| Manual | Para quién |
+|---|---|
+| `Manual_Soporte_e_Instalacion.pdf` | Instalación, configuración del equipo servidor y solución de problemas |
+| `Manual_Usuario_TI.pdf` | Rol TI: configuración inicial y cuenta del administrador |
+| `Manual_Usuario_Admin.pdf` | Administrador: menú, empleados, carnets NFC, sesiones e historial |
+| `Manual_Usuario_Mesero.pdf` · `Manual_Usuario_Cocina.pdf` · `Manual_Usuario_Caja.pdf` | Uso diario de cada rol |
+
+**Requisitos del servidor:** Windows 10/11 de 64 bits, 8 GB de RAM, permisos de administrador e internet solo durante la instalación.
+
+El código del instalador (Inno Setup 6 y scripts de PowerShell/VBScript) está en [`Instalador/`](Instalador).
+
+---
+
 # Guia Completa: Raspberry Pi + Lector NFC QuickTable
 
 ## Hardware necesario
